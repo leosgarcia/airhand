@@ -1,0 +1,354 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Comum -->
+    <string name="cancel">Cancelar</string>
+    <string name="close">Fechar</string>
+    <string name="save">Salvar</string>
+    <string name="delete">Excluir</string>
+    <string name="clear">Limpar</string>
+    <string name="back">Voltar</string>
+    <string name="retry">Tentar agora</string>
+    <string name="undo">Desfazer</string>
+    <string name="copy">Copiar</string>
+    <string name="copied">Copiado</string>
+    <string name="share">Compartilhar</string>
+    <string name="more">Mais</string>
+    <string name="menu">Menu</string>
+    <string name="got_it">Entendi</string>
+    <string name="allow">Permitir</string>
+    <string name="turn_on">Ativar</string>
+    <string name="granted">Ativado</string>
+    <string name="open_settings">Abrir configurações</string>
+    <string name="app_info">Informações do app</string>
+    <string name="on">Ligado</string>
+    <string name="off">Desligado</string>
+    <string name="unknown_device">Dispositivo desconhecido</string>
+    <string name="connect">Conectar</string>
+    <string name="connecting">Conectando…</string>
+    <string name="disconnect">Desconectar</string>
+    <string name="hardware">hardware</string>
+    <string name="software">software</string>
+
+    <!-- Abas -->
+    <string name="tab_connect">Remoto</string>
+    <string name="tab_share">Compartilhar tela</string>
+    <string name="tab_settings">Configurações</string>
+
+    <!-- Servidor -->
+    <string name="server">Servidor</string>
+    <string name="server_online">Online</string>
+    <string name="server_offline">Offline</string>
+    <string name="server_connecting">Conectando ao servidor…</string>
+    <string name="server_connected">Conectado ao servidor</string>
+
+    <!-- Aba Remoto -->
+    <string name="connect_title">Conectar a um dispositivo</string>
+    <string name="connect_hint">Digite o código de controle de 6 dígitos exibido no Airhand do outro dispositivo</string>
+    <string name="connect_paste">Colar código</string>
+    <string name="connect_no_code_in_clipboard">Não há código de controle na área de transferência</string>
+    <string name="my_devices">Meus dispositivos</string>
+    <string name="my_devices_empty">Os dispositivos aos quais você se conecta ficam salvos aqui, para conectar com apenas um toque da próxima vez</string>
+    <string name="device_waiting">Offline · conecta automaticamente quando voltar</string>
+    <string name="device_waiting_tv">Offline · conecta automaticamente quando voltar (pressione novamente para cancelar)</string>
+    <string name="device_rename">Renomear</string>
+    <string name="copy_code">Copiar código de controle</string>
+    <string name="device_delete_title">Remover dispositivo?</string>
+    <string name="device_delete_text">Remover “%1$s” de Meus dispositivos. Você precisará do código de controle dele para conectar novamente.</string>
+    <string name="device_deleted">Removido</string>
+
+    <!-- Aba Compartilhar -->
+    <string name="share_title">Compartilhar este celular</string>
+    <string name="share_intro_title">Permita que alguém ajude você remotamente</string>
+    <string name="share_intro_body">Após iniciar o compartilhamento, quem digitar o código de controle deste celular no Airhand poderá ver a tela e controlá-lo se o Controle remoto estiver ativado. Informe o código apenas a pessoas de confiança.</string>
+    <string name="share_start">Iniciar compartilhamento de tela</string>
+    <string name="share_cancelled">Cancelado, o compartilhamento não foi iniciado</string>
+    <string name="share_your_code">Seu código de controle</string>
+    <string name="share_ready">Aguardando alguém conectar</string>
+    <string name="share_code_message">Conecte-se ao meu celular com o Airhand, código de controle: %1$s</string>
+    <string name="share_viewers">Visualizando este celular</string>
+    <string name="share_no_viewers">Ninguém está conectado ainda</string>
+    <string name="share_kick_all">Desconectar todos</string>
+    <string name="share_kick_text">Desconectar todos os dispositivos que estão visualizando ou controlando este celular? Eles podem reconectar com o código de controle; altere o código para impedi-los.</string>
+    <string name="share_new_code">Alterar código de controle</string>
+    <string name="share_new_code_button">Novo código</string>
+    <string name="share_new_code_title">Alterar o código de controle?</string>
+    <string name="share_new_code_text">O código antigo para de funcionar imediatamente, os dispositivos conectados são desconectados e os dispositivos que salvaram este celular não conseguirão mais conectar.</string>
+    <string name="share_stop">Parar compartilhamento</string>
+    <string name="share_stop_title">Parar compartilhamento?</string>
+    <plurals name="share_stop_text">
+        <item quantity="one">%1$d dispositivo está visualizando este celular e será desconectado.</item>
+        <item quantity="other">%1$d dispositivos estão visualizando este celular e serão desconectados.</item>
+    </plurals>
+    <string name="share_stopped_by_system">O compartilhamento de tela foi encerrado pelo sistema</string>
+    <string name="share_stopped_no_permission">A gravação de tela não foi permitida</string>
+    <string name="permissions">Permissões</string>
+    <string name="perm_control">Controle remoto</string>
+    <string name="perm_control_desc">Permite que o outro lado toque, deslize e digite (requer o serviço de acessibilidade). Sem ele, só é possível visualizar</string>
+    <string name="perm_audio">Compartilhar som</string>
+    <string name="perm_audio_desc">Envia o que o celular está reproduzindo (nunca o microfone)</string>
+    <string name="perm_notifications">Notificações</string>
+    <string name="perm_notifications_desc">Exibe o código de controle e “Parar compartilhamento” durante o compartilhamento</string>
+    <string name="request_channel">Solicitações de conexão</string>
+    <string name="request_title">%1$s quer conectar</string>
+    <string name="request_wants_control">Ele verá e controlará este celular.</string>
+    <string name="request_wants_view">Ele verá a tela deste celular.</string>
+    <string name="request_text">%1$s De %2$s. Recusada automaticamente após %3$d s.</string>
+    <string name="request_allow">Permitir</string>
+    <string name="request_decline">Recusar</string>
+    <string name="request_safety">Código de segurança %1$s: o outro dispositivo mostra o mesmo se ninguém estiver interceptando</string>
+    <string name="session_safety">Código de segurança %1$s</string>
+    <string name="pairing_title">Digite o código de pareamento</string>
+    <string name="pairing_label">Código de pareamento</string>
+    <string name="pairing_hint">O código de pareamento de 6 dígitos no menu da bandeja do Airhand no outro computador. Ele memoriza este celular após parear</string>
+    <string name="require_approval">Perguntar antes de conectar</string>
+    <string name="require_approval_desc">Quando alguém digitar o código deste celular, você permite ou recusa primeiro. Um dispositivo permitido reconecta sem perguntar até o compartilhamento parar</string>
+    <string name="perm_battery">Executar em segundo plano</string>
+    <string name="perm_battery_desc">Impede que o sistema interrompa o compartilhamento quando a tela for bloqueada ou você trocar de app</string>
+    <string name="a11y_guide_title">Ativar controle remoto</string>
+    <string name="a11y_guide_steps">1. Toque em “Abrir configurações” e encontre “Controle remoto Airhand” em Acessibilidade (pode estar em “Apps transferidos” ou “Serviços instalados”)\n2. Ative a opção e confirme\n3. Volte para o Airhand</string>
+    <string name="a11y_guide_restricted">Se a chave estiver esmaecida com “Configuração restrita”: toque em “Informações do app”, depois em ⋮ no canto superior direito → “Permitir configurações restritas” e tente novamente.</string>
+    <string name="accessibility_label">Controle remoto Airhand</string>
+    <string name="accessibility_summary">Permite que dispositivos visualizando este celular o operem</string>
+    <string name="accessibility_description">Quando ativado, dispositivos conectados a este celular pelo Airhand podem tocar, deslizar, voltar e digitar texto nele. O Airhand não lê o que está na tela; apenas executa ações enquanto alguém está controlando o celular remotamente. Só funciona enquanto você compartilha a tela e pode ser desativado a qualquer momento.</string>
+
+    <!-- Notificação -->
+    <string name="notification_channel">Compartilhamento de tela</string>
+    <string name="notification_sharing">Compartilhando a tela</string>
+    <plurals name="notification_viewers">
+        <item quantity="one">%1$d dispositivo está visualizando este celular</item>
+        <item quantity="other">%1$d dispositivos estão visualizando este celular</item>
+    </plurals>
+    <string name="notification_code">Código de controle %1$s</string>
+    <string name="notification_connecting">Conectando ao servidor…</string>
+
+    <!-- Configurações -->
+    <string name="settings_server">Servidor</string>
+    <string name="server_address">Endereço do servidor</string>
+    <string name="server_address_hint">host:porta do servidor de retransmissão, ex.: relay.example.com:4433</string>
+    <string name="server_address_invalid">Use o formato host:porta</string>
+    <string name="server_fingerprint">Impressão digital do certificado</string>
+    <string name="fingerprint_none">Não definida: o certificado do servidor é memorizado na primeira conexão</string>
+    <string name="fingerprint_learned">Não definida, memorizada na primeira conexão (%1$s…)</string>
+    <string name="fingerprint_hint">A impressão digital SHA-256 exibida no log do servidor (64 dígitos hexadecimais, dois-pontos permitidos). Vazio = memorizar o certificado do servidor na primeira conexão e recusar outro diferente depois (salvar novamente esquece o memorizado)</string>
+    <string name="fingerprint_invalid">A impressão digital deve ter 64 dígitos hexadecimais</string>
+    <string name="settings_this_device">Este dispositivo</string>
+    <string name="device_name">Nome do dispositivo</string>
+    <string name="device_name_hint">O nome que os outros veem ao conectar</string>
+    <string name="settings_current_code">Atual %1$s · o código antigo para de funcionar imediatamente</string>
+    <string name="settings_no_code">Nenhum código de controle ainda (atribuído na primeira vez que você compartilhar)</string>
+    <string name="settings_code_reset">Você receberá um novo código de controle na próxima vez que compartilhar</string>
+    <string name="settings_remote">Controle remoto</string>
+    <string name="default_quality">Qualidade padrão</string>
+    <string name="touch_mode">Entrada por toque</string>
+    <string name="mode_auto">Automático (recomendado)</string>
+    <string name="mode_auto_desc">Trackpad para computadores, toque para celulares</string>
+    <string name="mode_trackpad">Trackpad</string>
+    <string name="mode_trackpad_desc">A tela funciona como o trackpad de um notebook: deslize para mover o ponteiro, toque para clicar. Preciso em computadores</string>
+    <string name="mode_trackpad_short">Deslize para mover o ponteiro</string>
+    <string name="mode_touch">Toque</string>
+    <string name="mode_touch_desc">Toque exatamente onde desejar, como no seu próprio celular</string>
+    <string name="mode_touch_short">Toque onde desejar</string>
+    <string name="mode_touch_phone_short">Igual ao seu celular</string>
+    <string name="play_audio">Reproduzir som remoto</string>
+    <string name="play_audio_desc">Ativar som ao conectar</string>
+    <string name="av_sync">Sincronia A/V</string>
+    <string name="av_sync_desc">Alinha imagem e som para vídeos, com latência extra no controle. Ativa enquanto o som estiver tocando.</string>
+    <string name="menu_av_sync_on">Sincronia A/V ligada</string>
+    <string name="menu_av_sync_off">Sincronia A/V desligada</string>
+    <string name="nav_keys">Teclas de navegação para celulares</string>
+    <string name="nav_keys_desc">Voltar, Início e Recentes abaixo da tela ao controlar um celular</string>
+    <string name="local_cursor">Cursor local ao arrastar janelas</string>
+    <string name="local_cursor_desc">O outro computador desenha o cursor na imagem ao arrastar ou redimensionar uma janela. Ligado: continua desenhando o cursor deste dispositivo, sem atraso. Desligado: mostra apenas o cursor da imagem</string>
+    <string name="settings_data">Dados</string>
+    <string name="clear_devices">Limpar dispositivos salvos</string>
+    <string name="clear_devices_desc">%1$d salvos</string>
+    <string name="clear_devices_confirm">Todos os dispositivos em Meus dispositivos serão removidos.</string>
+    <string name="data_note">Todos os dados (configurações, dispositivos salvos, código de controle deste celular) ficam na pasta privada do app. Nunca há backup externo e tudo é apagado ao desinstalar o app.</string>
+    <string name="settings_about">Sobre</string>
+    <string name="version">Versão</string>
+    <string name="version_value">%1$s · protocolo %2$d</string>
+
+    <!-- Predefinições de qualidade (mesmas do console desktop) -->
+    <string name="preset_saver">Economia</string>
+    <string name="preset_saver_desc">720p · 24 fps · 1,2 Mbps, para dados móveis</string>
+    <string name="preset_balanced">Equilibrado</string>
+    <string name="preset_balanced_desc">1080p · 30 fps · 4 Mbps</string>
+    <string name="preset_smooth">Fluido</string>
+    <string name="preset_smooth_desc">1080p · 60 fps · 8 Mbps</string>
+    <string name="preset_hd">HD</string>
+    <string name="preset_hd_desc">1440p · 60 fps · 16 Mbps</string>
+    <string name="preset_native">Original</string>
+    <string name="preset_native_desc">Resolução nativa · 60 fps · 30 Mbps</string>
+    <string name="codec">Formato de vídeo</string>
+    <string name="encoder_info">Usando %1$s %2$d×%3$d (%4$s, %5$s)</string>
+    <string name="scaling_priority">Redimensionamento</string>
+    <string name="priority_latency">Baixa latência</string>
+    <string name="priority_latency_desc">Redimensionado na GPU do computador remoto: menor latência e uso de CPU</string>
+    <string name="priority_clarity">Texto nítido</string>
+    <string name="priority_clarity_desc">Redimensionado na CPU do computador remoto com filtro mais nítido: texto mais legível ao reduzir telas de alta resolução, mais latência e CPU. Igual à baixa latência quando não precisa redimensionar</string>
+
+    <!-- Sessão -->
+    <string name="session_connecting">Conectando a %1$s…</string>
+    <string name="session_waiting_video">Aguardando a imagem…</string>
+    <string name="session_reconnecting">Conexão perdida, reconectando…</string>
+    <string name="session_waiting_host">%1$s está offline</string>
+    <string name="session_waiting_host_detail">Reconecta automaticamente quando o dispositivo voltar a ficar online</string>
+    <string name="session_ended">A conexão foi encerrada</string>
+    <string name="approving_title">Aguardando %1$s aceitar…</string>
+    <string name="approving_text">Uma solicitação apareceu no outro dispositivo; a sessão começa assim que for aceita lá</string>
+    <string name="approving_short">Aguardando aprovação…</string>
+    <string name="approving_tv">Aguardando o outro dispositivo aceitar a solicitação… (Voltar para cancelar)</string>
+    <string name="session_active">Conectado · toque para voltar à tela remota</string>
+    <string name="disconnect_title">Desconectar?</string>
+    <string name="disconnect_text">Desconectar de “%1$s”.</string>
+    <string name="latency_ms">%1$d ms</string>
+    <!-- Caminho do vídeo: Direta sem passar pelo servidor, Retransmitida passando pelo servidor -->
+    <string name="path_direct">Direta</string>
+    <string name="path_relayed">Retransmitida</string>
+    <string name="clipboard_received">Área de transferência remota copiada</string>
+    <string name="audio_playback_failed">Não foi possível reproduzir o som: %1$s</string>
+    <string name="menu_keyboard">Teclado</string>
+    <string name="menu_shortcuts">Atalhos</string>
+    <string name="menu_sound_on">Som ligado</string>
+    <string name="menu_sound_off">Som desligado</string>
+    <string name="menu_mouse_lock_on">Trava do mouse ligada</string>
+    <string name="menu_mouse_lock_off">Trava do mouse desligada</string>
+    <string name="menu_quality">Qualidade</string>
+    <string name="menu_clipboard">Área de transf.</string>
+    <string name="menu_displays">Telas</string>
+    <string name="menu_fit">Ajustar à tela</string>
+    <string name="menu_help">Gestos</string>
+    <string name="hide_keyboard">Ocultar teclado</string>
+    <string name="display_n">Tela %1$d</string>
+    <string name="display_primary">principal</string>
+    <string name="clipboard_send">Enviar para a área de transf. remota</string>
+    <string name="clipboard_send_desc">Envia o texto copiado para que possa ser colado lá</string>
+    <string name="clipboard_sent">Enviado para a área de transferência remota</string>
+    <string name="clipboard_type">Digitar texto</string>
+    <string name="clipboard_type_desc">Digita o texto copiado no campo em foco no outro lado</string>
+
+    <!-- Atalhos -->
+    <string name="combo_ctrl_alt_del">Ctrl + Alt + Del</string>
+    <string name="combo_alt_tab">Alt + Tab alternar janelas</string>
+    <string name="combo_win">Win menu Iniciar</string>
+    <string name="combo_win_d">Win + D mostrar área de trabalho</string>
+    <string name="combo_win_e">Win + E Explorador de Arquivos</string>
+    <string name="combo_win_l">Win + L bloquear</string>
+    <string name="combo_alt_f4">Alt + F4 fechar janela</string>
+    <string name="combo_task_manager">Ctrl + Shift + Esc Gerenciador de Tarefas</string>
+    <string name="combo_copy">Ctrl + C copiar</string>
+    <string name="combo_paste">Ctrl + V colar</string>
+    <string name="combo_undo">Ctrl + Z desfazer</string>
+    <string name="combo_print_screen">PrintScreen captura de tela</string>
+    <string name="combo_cmd_tab">Command + Tab alternar apps</string>
+    <string name="combo_spotlight">Command + Espaço Spotlight</string>
+    <string name="combo_mission_control">Control + ↑ Mission Control</string>
+    <string name="combo_cmd_w">Command + W fechar janela</string>
+    <string name="combo_cmd_q">Command + Q sair do app</string>
+    <string name="combo_force_quit">Command + Option + Esc forçar encerramento</string>
+    <string name="combo_lock_mac">Control + Command + Q bloquear tela</string>
+    <string name="combo_screenshot_mac">Command + Shift + 5 captura de tela</string>
+    <string name="combo_copy_mac">Command + C copiar</string>
+    <string name="combo_paste_mac">Command + V colar</string>
+    <string name="combo_undo_mac">Command + Z desfazer</string>
+
+    <!-- Ações de sistema (celulares) -->
+    <string name="action_back">Voltar</string>
+    <string name="action_home">Início</string>
+    <string name="action_recents">Apps recentes</string>
+    <string name="action_notifications">Notificações</string>
+    <string name="action_quick_settings">Configurações rápidas</string>
+    <string name="action_screenshot">Captura de tela</string>
+    <string name="action_lock_screen">Bloquear tela</string>
+    <string name="action_power_menu">Menu de energia</string>
+    <string name="action_volume_up">Aumentar volume</string>
+    <string name="action_volume_down">Diminuir volume</string>
+
+    <!-- Gestos -->
+    <string name="tips_trackpad">Modo trackpad</string>
+    <string name="tips_touch">Modo toque</string>
+    <string name="tips_passthrough">Igual a usar seu próprio celular</string>
+    <string name="tips_menu">O botão redondo na lateral é o menu: teclado, atalhos, entrada por toque, qualidade… Você pode arrastá-lo para fora do caminho.</string>
+    <string name="g_slide">Deslizar um dedo</string>
+    <string name="g_tap">Toque</string>
+    <string name="g_long_press">Toque longo</string>
+    <string name="g_tap_then_drag">Tocar, segurar e arrastar</string>
+    <string name="g_two_tap">Toque com dois dedos</string>
+    <string name="g_two_slide">Arrastar com dois dedos</string>
+    <string name="g_pinch">Pinça</string>
+    <string name="g_three_tap">Toque com três dedos</string>
+    <string name="g_touch">Tocar, segurar, deslizar</string>
+    <string name="g_nav_keys">As três teclas abaixo</string>
+    <string name="g_move_pointer">Mover o ponteiro</string>
+    <string name="g_left_click">Clicar (toque duas vezes para clique duplo)</string>
+    <string name="g_right_click">Clique direito</string>
+    <string name="g_click_there">Clicar sob o dedo</string>
+    <string name="g_right_click_there">Clique direito sob o dedo</string>
+    <string name="g_drag">Arrastar com o botão esquerdo (selecionar texto, mover janelas)</string>
+    <string name="g_scroll">Rolar</string>
+    <string name="g_zoom">Ampliar (a visualização acompanha o ponteiro)</string>
+    <string name="g_zoom_pan">Ampliar e mover a visualização</string>
+    <string name="g_zoom_pan_local">Ampliar e mover a visualização (apenas aqui)</string>
+    <string name="g_keyboard">Mostrar / ocultar teclado</string>
+    <string name="g_same_as_phone">Operar diretamente no outro celular</string>
+    <string name="g_nav_keys_desc">Voltar, Início, Apps recentes</string>
+    <string name="g_fingers">Dois ou mais dedos</string>
+    <string name="g_fingers_desc">Também repassados diretamente: pinça para zoom, gestos multitoque</string>
+    <string name="g_menu_keyboard">Menu → Teclado</string>
+
+    <!-- Avisos do host -->
+    <string name="notice_no_displays">O outro dispositivo não tem nenhuma tela para capturar</string>
+    <string name="notice_wayland">O outro computador está usando Wayland: apenas aplicativos X11 (XWayland) podem ser capturados e controlados. Entre com uma sessão X11 (Xorg) lá</string>
+    <string name="notice_capture_failed">Falha na captura de tela no outro dispositivo, tentando novamente: %1$s</string>
+    <string name="notice_audio_failed">O outro dispositivo não consegue capturar som: %1$s</string>
+    <string name="notice_android_no_input">O controle remoto (serviço de acessibilidade) está desligado no outro celular: você pode assistir, mas não operar</string>
+    <string name="notice_mac_no_screen_input">O outro Mac não concedeu ao Airhand “Gravação de Tela e Áudio do Sistema” e “Acessibilidade”: sem imagem, sem som e sem controle</string>
+    <string name="notice_mac_no_input">O outro Mac não concedeu ao Airhand “Acessibilidade”, portanto o teclado e o mouse não podem ser controlados</string>
+    <string name="notice_mac_no_screen">O outro Mac não concedeu ao Airhand “Gravação de Tela e Áudio do Sistema”: sem imagem e sem som</string>
+
+    <!-- Problemas (tipos, ver problem.rs no Rust) -->
+    <string name="problem_server_unreachable">Não foi possível conectar ao servidor: %1$s</string>
+    <string name="problem_cert_mismatch">O certificado do servidor não corresponde à impressão digital nas Configurações (ou à memorizada na primeira conexão); a conexão pode estar sendo interceptada. Se o servidor realmente recebeu um novo certificado, salve a impressão digital novamente nas Configurações</string>
+    <string name="problem_incompatible_update_app">Incompatível com o servidor: o servidor é mais recente, atualize o Airhand</string>
+    <string name="problem_incompatible_update_server">Incompatível com o servidor: o servidor é mais antigo, atualize o servidor</string>
+    <string name="problem_server_lost">Conexão perdida com o servidor: %1$s</string>
+    <string name="problem_not_connected">Ainda não conectado ao servidor, tente novamente em instantes</string>
+    <string name="problem_invalid_code">O código de controle tem 6 dígitos</string>
+    <string name="problem_code_not_found">Código de controle não encontrado ou o dispositivo está offline</string>
+    <string name="problem_rate_limited">Muitas tentativas, tente novamente mais tarde</string>
+    <string name="problem_host_busy">O outro dispositivo tem muitas conexões</string>
+    <string name="problem_server_timeout">O servidor não respondeu a tempo</string>
+    <string name="problem_host_offline">O dispositivo está offline</string>
+    <string name="problem_host_key_changed">A identidade do outro dispositivo difere da última conexão: ele pode ter reinstalado o Airhand ou alguém pode estar se passando por ele. Depois de confirmar que foi reinstalado, digite o código de pareamento atual para parear novamente (celulares não têm código de pareamento: remova-o de Meus dispositivos e conecte novamente)</string>
+    <string name="problem_pairing_required">Primeira conexão a este dispositivo: digite o código de pareamento exibido no menu da bandeja do Airhand naquele computador</string>
+    <string name="problem_pairing_failed">Código de pareamento incorreto, verifique o código no menu da bandeja do outro computador</string>
+    <string name="problem_pairing_unavailable">O outro computador pausou o pareamento após muitos códigos incorretos: peça ao usuário para gerar um novo código de pareamento no menu da bandeja</string>
+    <string name="problem_peer_incompatible_update_app">Incompatível com o outro dispositivo: ele é mais recente, atualize o Airhand neste celular</string>
+    <string name="problem_peer_incompatible_update_peer">Incompatível com o outro dispositivo: ele é mais antigo, peça ao usuário dele para atualizar o Airhand</string>
+    <string name="problem_host_ended">O outro lado encerrou a sessão</string>
+    <string name="problem_host_unresponsive">O outro dispositivo parou de responder</string>
+    <string name="problem_kicked">O outro lado desconectou você</string>
+    <string name="problem_code_changed">O outro lado alterou o código de controle</string>
+    <string name="problem_declined">O outro lado recusou a conexão</string>
+    <string name="problem_unanswered">Ninguém do outro lado respondeu à solicitação de conexão</string>
+    <string name="problem_session_ended">A sessão foi encerrada</string>
+    <string name="problem_no_session">A sessão não existe mais</string>
+    <string name="problem_no_clipboard_text">Não há texto na área de transferência</string>
+    <string name="problem_failed">Algo deu errado: %1$s</string>
+
+    <!-- TV -->
+    <string name="tv_enter_code">Digite o código de controle</string>
+    <string name="tv_enter_code_hint">Use as teclas numéricas do controle remoto ou o teclado abaixo</string>
+    <string name="tv_recent">Recentes</string>
+    <string name="tv_recent_empty">Os dispositivos aos quais você se conectar aparecerão aqui</string>
+    <string name="tv_session_hint">Pressione OK para o menu · Voltar para desconectar</string>
+    <string name="tv_sound">Som</string>
+    <string name="tv_info">Informações da conexão</string>
+    <string name="tv_device_delete_hint">Para remover um dispositivo, use o botão excluir ao lado dele, ou segure OK / pressione Menu nele</string>
+    <string name="codec_auto_value">Automático (%1$s)</string>
+    <string name="tv_scale">Tamanho da imagem</string>
+    <string name="tv_scale_fit">Ajustar</string>
+    <string name="tv_scale_fill">Preencher (cortar bordas)</string>
+    <string name="tv_scale_stretch">Esticar</string>
+</resources>
